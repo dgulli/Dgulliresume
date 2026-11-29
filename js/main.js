@@ -85,7 +85,7 @@
     }).join("") + "</div></div>";
 
   /* ---------------- ProjectsSection ---------------- */
-  $("#work").innerHTML = '<div class="wrap">' + head("Selected work", "Things I've designed and built.", "A few engagements that show how I work. The full detail is in the experience section below.") +
+  $("#work").innerHTML = '<div class="wrap">' + head("Selected work", "Things I've designed and built.", "A few engagements that show how I work. The full detail is in the experience section below. " + R.namesNote) +
     '<div class="work">' + R.projects.map(function (p, i) {
       return '<article class="card card--lift project" data-reveal style="--i:' + (i % 3) + '">' +
         '<span class="project__client">' + p.client + "</span><h3>" + p.name + '</h3><p class="project__summary">' + p.summary + "</p>" +

@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <style>
     /* Printable resume. Content comes from js/data.js. */
-    @page { size: A4; margin: 11mm 13mm; }
+    @page { size: A4; margin: 10mm 13mm; }
     * { box-sizing: border-box; }
     body { margin: 0; background: #f0f0ec; color: #15191a; font: 400 9.3pt/1.42 "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
     .bar { max-width: 210mm; margin: 0 auto; padding: 16px 4px; display: flex; justify-content: space-between; gap: 12px; font-size: 15px; }
@@ -25,8 +25,9 @@
     h2 { font-size: 11pt; text-transform: uppercase; letter-spacing: .1em; color: #0f766e; border-bottom: 1px solid #dfe1dc; padding-bottom: 3px; margin: 11px 0 6px; break-after: avoid; }
     h3 { font-size: 11pt; margin-top: 8px; break-after: avoid; }
     p { margin: 0; }
+    .note { font-size: 8.8pt; color: #4d5557; font-style: italic; }
     ul { margin: 4px 0 0; padding-left: 16px; }
-    li { margin-bottom: 1.5px; }
+    li { margin-bottom: 1px; }
     .role { display: flex; justify-content: space-between; gap: 14px; margin-top: 5px; font-weight: 600; break-after: avoid; }
     .role span:last-child { font-weight: 400; color: #4d5557; text-align: right; font-size: 8.8pt; flex: none; max-width: 48%; }
     .skills li, .creds li { margin-bottom: 2px; }
@@ -47,7 +48,7 @@
         '<p class="meta">' + R.location + ' | <a href="mailto:' + R.email + '">' + R.email + "</a> | " + '<a href="' + R.linkedin + '">' + R.linkedinLabel + "</a></p>" +
         "<h2>Summary</h2><p>" + R.summary + "</p>" +
         '<h2>Skills</h2><ul class="skills">' + R.skills.map(function (s) { return "<li><b>" + s.group + ":</b> " + s.items.join(", ") + "</li>"; }).join("") + "</ul>" +
-        "<h2>Experience</h2>" + R.experience.map(function (c) {
+        "<h2>Experience</h2><p class=\"note\">" + R.namesNote + "</p>" + R.experience.map(function (c) {
           return "<h3>" + c.company + "</h3>" + c.roles.map(function (r) {
             return [{ title: r.title, period: r.period }].concat(r.extraTitles || []).map(function (t) {
               return '<div class="role"><span>' + t.title + "</span><span>" + t.period + "</span></div>";

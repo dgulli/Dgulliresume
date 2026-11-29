@@ -30,12 +30,13 @@ window.RESUME = {
     facts: ["20+ years customer-facing", "6 years at Google Cloud", "NV1 security cleared"],
   },
 
-  /* ---------- Names shown in the scrolling strip ---------- */
+  /* ---------- Industries shown in the scrolling strip ---------- */
   engagements: [
-    "Bank of Singapore", "Bendigo Bank", "Telstra", "ANZ Bank", "Atlassian", "Canva",
-    "Macquarie Bank", "Zip Co", "Department of Defence", "Bureau of Meteorology",
-    "MLC Life Insurance", "Latitude Financial Services",
+    "Major Australian banks", "Southeast Asian banking", "Telecommunications", "Australian unicorns",
+    "Federal government", "Life insurance", "Consumer finance", "Fintech", "Payments",
   ],
+  // Customers are described generically. Shown on the site and the printable resume.
+  namesNote: "Customer names are available on request.",
 
   /* ---------- Resume summary (used verbatim on the printable resume) ---------- */
   summary:
@@ -93,7 +94,7 @@ window.RESUME = {
   projects: [
     {
       name: "Adverse media screening platform",
-      client: "Bank of Singapore",
+      client: "Major Southeast Asian bank",
       summary: "A six-stage AI screening platform covering English and Chinese media under MAS Notice 626.",
       points: [
         "Led the architecture and authored three of the six stages, including multilingual entity resolution.",
@@ -104,7 +105,7 @@ window.RESUME = {
     },
     {
       name: "LLM evaluation and reliability",
-      client: "Bank of Singapore",
+      client: "Major Southeast Asian bank",
       summary: "A production evaluation harness, plus the changes that made model output repeatable and cheaper.",
       points: [
         "Reference-free five-pillar scorecards, LLM-as-a-judge and 95% confidence intervals, with regression gates in CI.",
@@ -115,7 +116,7 @@ window.RESUME = {
     },
     {
       name: "Enterprise agentic AI platform",
-      client: "Bendigo Bank",
+      client: "Major Australian bank",
       summary: "A platform that lets business units build and deploy their own AI agents while customer data stays in Australia.",
       points: [
         "Sole architect and author: 11 Terraform modules, 5 reusable Python agent archetypes and an 11-chapter technical design.",
@@ -126,7 +127,7 @@ window.RESUME = {
     },
     {
       name: "Fail-closed AI guardrails and MCP connectors",
-      client: "Bendigo Bank",
+      client: "Major Australian bank",
       summary: "In-region screening of every prompt and response, and a faster way to plug in new tools.",
       points: [
         "Screens for prompt injection, jailbreaks and tax file numbers.",
@@ -137,7 +138,7 @@ window.RESUME = {
     },
     {
       name: "Sovereign cloud landing zone",
-      client: "Telstra",
+      client: "Major Australian telco",
       summary: "A sovereign landing zone built to meet national sovereignty requirements.",
       points: [
         "Programmatic regulatory perimeters and zero-trust controls.",
@@ -148,19 +149,19 @@ window.RESUME = {
     },
     {
       name: "Payments platform architecture",
-      client: "ANZ Bank",
+      client: "Major Australian bank",
       summary: "Architecture for a payments platform carrying 60% of Australia's transaction volume.",
       points: [
-        "Led the architecture for ANZ's payments platform.",
+        "Led the architecture for the bank's payments platform.",
         "Designed to a 99.999% SLA.",
-        "Earlier at ANZ: an event-driven system automating project provisioning and security perimeter enrolment.",
+        "Earlier at the same bank: an event-driven system automating project provisioning and security perimeter enrolment.",
       ],
       tags: ["High availability", "Payments", "Google Cloud"],
     },
     {
       name: "Cell-based architecture on Google Cloud",
-      client: "Atlassian",
-      summary: "A planned cell-based architecture for Atlassian's Google Cloud deployment.",
+      client: "Australian unicorn",
+      summary: "A planned cell-based architecture for the company's Google Cloud deployment.",
       points: [
         "Co-developed the architecture and consulted on its design.",
         "Planned for an estimated 27,000 CPUs serving 27 million users.",
@@ -178,7 +179,7 @@ window.RESUME = {
           title: "Forward Deployed Engineer (L7)",
           period: "August 2026 to present",
           bullets: [
-            { lead: "Bank of Singapore adverse media screening", text: "led the architecture and wrote core code for a six-stage AI screening platform covering English and Chinese media under MAS Notice 626. Authored three of the six stages, including multilingual entity resolution and a compliance advisor agent limited to a read-only database sandbox." },
+            { lead: "Adverse media screening for a major Southeast Asian bank", text: "led the architecture and wrote core code for a six-stage AI screening platform covering English and Chinese media under MAS Notice 626. Authored three of the six stages, including multilingual entity resolution and a compliance advisor agent limited to a read-only database sandbox." },
             { lead: "LLM evaluation", text: "designed and built the platform's production evaluation harness, with reference-free five-pillar scorecards, LLM-as-a-judge, 95% confidence intervals, golden and synthetic test cohorts, and regression gates in CI. Validated the pipeline at 0.958 macro F1, zero false negatives and 1.000 citation faithfulness across 168- and 240-subject cohorts." },
             { lead: "Reliability and cost of model output", text: "replaced free-form LLM probability scores with a discrete ordinal taxonomy and deterministic scoring, which removed classification drift between identical runs. Combined with prompt and caching changes, this cut inference latency by 42% and model API cost by 68%." },
             { lead: "AI-assisted engineering", text: "built an autonomous bug triage and remediation pipeline and a verification agent that keep a 6,559-test monorepo at a 100% pass rate." },
@@ -188,15 +189,15 @@ window.RESUME = {
           title: "Enterprise Architect and AUNZ Pre-sales Site Lead (L7)",
           period: "March 2022 to August 2026",
           bullets: [
-            { lead: "Bendigo Bank enterprise agentic AI platform", text: "sole architect and author of a platform that lets business units build and deploy their own AI agents while keeping customer data inside Australia under APRA CPS 234. Delivered 11 Terraform modules, 5 reusable Python agent archetypes and an 11-chapter technical design." },
+            { lead: "Enterprise agentic AI platform for a major Australian bank", text: "sole architect and author of a platform that lets business units build and deploy their own AI agents while keeping customer data inside Australia under APRA CPS 234. Delivered 11 Terraform modules, 5 reusable Python agent archetypes and an 11-chapter technical design." },
             { lead: "AI guardrails", text: "built fail-closed guardrails that screen every prompt and response in-region for prompt injection, jailbreaks and tax file numbers. Blocked every adversarial payload across 60 benchmark scenarios." },
             { lead: "MCP and tool integration", text: "built MCP connectors for Microsoft SharePoint and Chinese-language news search, reducing the time to add a new tool or data source from weeks to under 48 hours." },
-            { lead: "Teaching and stakeholder alignment", text: "ran an eight-sprint architecture workshop series for Bendigo Bank's architects, security teams and platform developers. The designs passed the bank's CISO and model risk reviews on first submission." },
-            { lead: "Pre-sales leadership", text: "as AUNZ Pre-sales Site Lead, introduced a deal qualification framework to diagnose and unblock priority deals. Contributed technical architecture to wins including Canva, Macquarie Bank and Zip Co." },
-            { lead: "Telstra sovereign cloud", text: "architected a sovereign landing zone with programmatic regulatory perimeters, infrastructure as code and zero-trust controls to meet national data, cryptographic and operational sovereignty requirements." },
-            { lead: "ANZ Bank", text: "led the architecture for ANZ's payments platform (99.999% SLA, 60% of Australia's transaction volume)." },
-            { lead: "Atlassian", text: "co-developed and consulted on Atlassian's planned cell-based architecture for its Google Cloud deployment, for an estimated 27,000 CPUs serving 27 million users." },
-            { lead: "Department of Defence", text: "authored the cloud foundations proposal mapping the architecture to the ISM for Official: Sensitive and Protected workloads." },
+            { lead: "Teaching and stakeholder alignment", text: "ran an eight-sprint architecture workshop series for the bank's architects, security teams and platform developers. The designs passed the bank's CISO and model risk reviews on first submission." },
+            { lead: "Pre-sales leadership", text: "as AUNZ Pre-sales Site Lead, introduced a deal qualification framework to diagnose and unblock priority deals. Contributed technical architecture to wins with an Australian unicorn, a major Australian bank and an ASX-listed fintech." },
+            { lead: "Sovereign cloud for a major Australian telco", text: "architected a sovereign landing zone with programmatic regulatory perimeters, infrastructure as code and zero-trust controls to meet national data, cryptographic and operational sovereignty requirements." },
+            { lead: "Payments platform for a major Australian bank", text: "led the architecture for the bank's payments platform (99.999% SLA, 60% of Australia's transaction volume)." },
+            { lead: "Cell-based architecture for an Australian unicorn", text: "co-developed and consulted on the company's planned cell-based architecture for its Google Cloud deployment, for an estimated 27,000 CPUs serving 27 million users." },
+            { lead: "Australian federal government department", text: "authored the cloud foundations proposal mapping the architecture to the ISM for Official: Sensitive and Protected workloads." },
             { lead: "Community", text: "Google GenAI Ambassador and AI Accelerator Mentor. Designed hands-on lab content for the Sydney Cloud Summit 2026 Builder Zone." },
           ],
         },
@@ -204,9 +205,9 @@ window.RESUME = {
           title: "Cloud Consultant (L6)",
           period: "July 2020 to March 2022",
           bullets: [
-            { text: "Product owner for an ANZ Bank platform team, designing an event-driven system that automated project provisioning and security perimeter enrolment." },
+            { text: "Product owner for a platform team at a major Australian bank, designing an event-driven system that automated project provisioning and security perimeter enrolment." },
             { text: "Led the first global engagement of the Cloud App Modernisation Program, directing a team of 10 across multiple regions." },
-            { text: "Designed the architecture for isolating ANZ New Zealand workloads under the RBNZ BS11 outsourcing policy." },
+            { text: "Designed the architecture for isolating the bank's New Zealand workloads under the RBNZ BS11 outsourcing policy." },
           ],
         },
       ],
@@ -218,8 +219,8 @@ window.RESUME = {
           title: "Principal Consultant",
           period: "September 2017 to August 2018 and April 2019 to July 2020",
           bullets: [
-            { text: "Led infrastructure and data teams building an AWS control plane and a data archiving platform holding 50 TB and 2.2 billion records for MLC Life Insurance." },
-            { text: "Led 12 engineers building secure, reusable enterprise API microservices in Go and Java on AWS for Latitude Financial Services." },
+            { text: "Led infrastructure and data teams building an AWS control plane and a data archiving platform holding 50 TB and 2.2 billion records for a major Australian life insurer." },
+            { text: "Led 12 engineers building secure, reusable enterprise API microservices in Go and Java on AWS for an Australian consumer finance company." },
           ],
         },
       ],
@@ -247,7 +248,7 @@ window.RESUME = {
           bullets: [
             { text: "As CTO, directed a 200-person national engineering and technical pre-sales organisation across five practices, and owned pre-sales governance, architecture design and estimation." },
             { text: "As Solution Architect, worked with enterprise and government customers on more than 130 projects in a combined pre-sales and architecture role." },
-            { text: "Lead architect for the Bureau of Meteorology's mobile app backend on AWS, supporting more than 100,000 active users on launch day." },
+            { text: "Lead architect for an Australian federal government agency's mobile app backend on AWS, supporting more than 100,000 active users on launch day." },
           ],
         },
       ],
