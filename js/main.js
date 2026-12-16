@@ -17,6 +17,7 @@
     pin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
     linkedin: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5v6M8 7.5v.01M12 16.5v-6M12 13a2.5 2.5 0 0 1 4.5-1.200V16.5"/></svg>',
     github: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>',
+    blog: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>',
     external: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>',
     check: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.800 2.800L16 9.5"/></svg>',
     chevron: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>',
@@ -90,7 +91,7 @@
   var ossHtml = (R.openSource && R.openSource.length) ?
     '<div class="oss" data-reveal>' +
       '<div class="oss__head">' +
-        '<div><span class="kicker">Open source</span><h3>Public code on GitHub</h3></div>' +
+        '<div><span class="kicker">Open source &amp; writing</span><h3>Public code and build blog</h3></div>' +
         (R.github ? '<a class="oss__profile" href="' + R.github + '" target="_blank" rel="noopener">' + ICON.github + "<span>" + R.githubLabel + "</span>" + ICON.arrow + "</a>" : "") +
       "</div>" +
       '<div class="oss__grid">' + R.openSource.map(function (o, i) {
@@ -148,6 +149,7 @@
       '<div class="contact__item"><span class="contact__icon">' + ICON.mail + '</span><div class="contact__meta"><small>Email</small><a href="mailto:' + R.email + '" style="text-decoration:none"><span>' + R.email + '</span></a></div><button class="copy" type="button" id="copyEmail">Copy</button></div>' +
       '<a class="contact__item" href="' + R.linkedin + '" target="_blank" rel="noopener"><span class="contact__icon">' + ICON.linkedin + '</span><div class="contact__meta"><small>LinkedIn</small><span>' + R.linkedinLabel + "</span></div></a>" +
       (R.github ? '<a class="contact__item" href="' + R.github + '" target="_blank" rel="noopener"><span class="contact__icon">' + ICON.github + '</span><div class="contact__meta"><small>GitHub</small><span>' + R.githubLabel + "</span></div></a>" : "") +
+      (R.blog ? '<a class="contact__item" href="' + R.blog + '" target="_blank" rel="noopener"><span class="contact__icon">' + ICON.blog + '</span><div class="contact__meta"><small>Build blog</small><span>' + R.blogLabel + "</span></div></a>" : "") +
       '<div class="contact__item"><span class="contact__icon">' + ICON.pin + '</span><div class="contact__meta"><small>Location</small><span>' + R.location + "</span></div></div>" +
     "</div>" +
     '<form class="card form" id="contactForm" data-reveal style="--i:1">' +
@@ -160,7 +162,7 @@
 
   /* ---------------- Footer ---------------- */
   $("#footer").innerHTML = '<div class="wrap footer__inner"><div><strong>' + R.name + "</strong><br>" + R.shortTitle + ". Built with care in Melbourne.</div>" +
-    '<div class="footer__links"><a href="mailto:' + R.email + '">Email</a><a href="' + R.linkedin + '" target="_blank" rel="noopener">LinkedIn</a>' + (R.github ? '<a href="' + R.github + '" target="_blank" rel="noopener">GitHub</a>' : "") + '<a href="' + R.resumePdf + '" download>Resume</a><a href="#home">Back to top ↑</a></div>' +
+    '<div class="footer__links"><a href="mailto:' + R.email + '">Email</a><a href="' + R.linkedin + '" target="_blank" rel="noopener">LinkedIn</a>' + (R.github ? '<a href="' + R.github + '" target="_blank" rel="noopener">GitHub</a>' : "") + (R.blog ? '<a href="' + R.blog + '" target="_blank" rel="noopener">Build blog</a>' : "") + '<a href="' + R.resumePdf + '" download>Resume</a><a href="#home">Back to top ↑</a></div>' +
     "<div>© " + new Date().getFullYear() + " " + R.name + "</div></div>";
 
   /* ============================================================

@@ -20,6 +20,8 @@ window.RESUME = {
   linkedinLabel: "linkedin.com/in/davegulli",
   github: "https://github.com/dgulli",
   githubLabel: "github.com/dgulli",
+  blog: "https://dgulli.github.io/ForgingwithDave/",
+  blogLabel: "Forging with Dave",
   resumePdf: "assets/Dave-Gulli-Resume.pdf",
 
   /* ---------- Hero ---------- */
@@ -191,6 +193,12 @@ window.RESUME = {
       url: "https://github.com/dgulli/gemma-local",
       summary: "Local Gemma 4 inference setup on Linux and RDNA4 via Ollama, wired into OpenCode and MCP servers.",
       tags: ["Gemma 4", "Ollama", "MCP"],
+    },
+    {
+      name: "Forging with Dave",
+      url: "https://dgulli.github.io/ForgingwithDave/",
+      summary: "Build blog with visual guides and technical notes on secure ADK and Cloud Run auth, FastFabric and GCP architecture.",
+      tags: ["Build blog", "ADK", "GCP"],
     },
   ],
 

@@ -263,7 +263,7 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .oss__profile svg { width: 17px; height: 17px; color: var(--accent); transition: transform .25s var(--ease); }
 .oss__profile:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
 .oss__profile:hover svg:last-child { transform: translateX(3px); }
-.oss__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.oss__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
 .oss__card { display: flex; flex-direction: column; padding: 22px 24px; text-decoration: none; }
 .oss__card-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .oss__card-top h4 { font-size: 18.5px; font-weight: 600; transition: color .25s; }
@@ -272,7 +272,7 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .oss__card:hover .oss__card-top svg { color: var(--accent); transform: translate(2px, -2px); }
 .oss__summary { margin: 10px 0 18px; color: var(--muted); font-size: 15px; line-height: 1.5; }
 .oss__card .chips { margin-top: auto; }
-@media (max-width: 920px) { .oss__grid { grid-template-columns: 1fr; } }
+@media (max-width: 720px) { .oss__grid { grid-template-columns: 1fr; } }
 
 /* ---------- Experience timeline ---------- */
 .timeline { position: relative; padding-left: 40px; }
