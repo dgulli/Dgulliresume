@@ -11,13 +11,15 @@ window.RESUME = {
   name: "Dave Gulli",
   initials: "DG",
   photo: "assets/dave-gulli.jpg", // delete this line to fall back to the initials avatar
-  title: "Forward Deployed Engineer and AI Architect (L7), Google Cloud",
-  shortTitle: "Forward Deployed Engineer & AI Architect",
+  title: "Forward Deployed Engineer (L7), Google Cloud",
+  shortTitle: "Forward Deployed Engineer",
   employer: "Google Cloud",
   location: "Melbourne, Australia",
   email: "dgulli@gmail.com",
   linkedin: "https://www.linkedin.com/in/davegulli/",
   linkedinLabel: "linkedin.com/in/davegulli",
+  github: "https://github.com/dgulli",
+  githubLabel: "github.com/dgulli",
   resumePdf: "assets/Dave-Gulli-Resume.pdf",
 
   /* ---------- Hero ---------- */
@@ -26,7 +28,7 @@ window.RESUME = {
     headline: ["I take generative AI", "from idea to production", "in regulated industries."],
     accentLine: 1, // which headline line gets the accent colour (0-based)
     intro:
-      "I'm a Forward Deployed Engineer and AI Architect at Google Cloud. I design and build agentic systems, evaluation frameworks and guardrails for banks, telcos and government agencies across Australia and Asia-Pacific, working hands-on with their teams until they're live.",
+      "I'm a Forward Deployed Engineer at Google Cloud. I design and build agentic systems, evaluation frameworks and guardrails for banks, telcos and government agencies across Australia and Asia-Pacific, working hands-on with their teams until they're live.",
     facts: ["20+ years customer-facing", "6 years at Google Cloud", "NV1 security cleared"],
   },
 
@@ -40,7 +42,7 @@ window.RESUME = {
 
   /* ---------- Resume summary (used verbatim on the printable resume) ---------- */
   summary:
-    "AI architect and forward deployed engineer with more than 20 years in customer-facing technical roles, the last six at Google Cloud. I advise banks, telcos and government agencies across Australia and Asia-Pacific on adopting generative AI, then design and build the agentic systems, evaluation frameworks and guardrails that take them into production under APRA, MAS and ISM requirements. Former CTO and AUNZ pre-sales site lead who works with executives and engineering teams alike and writes production Python. NV1 security cleared.",
+    "Forward deployed engineer with more than 20 years in customer-facing technical roles, the last six at Google Cloud. I advise banks, telcos and government agencies across Australia and Asia-Pacific on adopting generative AI, then design and build the agentic systems, evaluation frameworks and guardrails that take them into production under APRA, MAS and ISM requirements. Former CTO and AUNZ pre-sales site lead who works with executives and engineering teams alike and writes production Python. NV1 security cleared.",
 
   /* ---------- About section (website wording) ---------- */
   about: [
@@ -167,6 +169,28 @@ window.RESUME = {
         "Planned for an estimated 27,000 CPUs serving 27 million users.",
       ],
       tags: ["Cell-based architecture", "Scale", "Google Cloud"],
+    },
+  ],
+
+  /* ---------- Open source (compact row below selected work) ---------- */
+  openSource: [
+    {
+      name: "SSM_MCP",
+      url: "https://github.com/dgulli/SSM_MCP",
+      summary: "MCP server for Google Cloud Secure Source Manager with FastMCP 2.0, ADC auth, test suite, Docker and Terraform.",
+      tags: ["Python", "MCP", "Terraform"],
+    },
+    {
+      name: "MyAITeam",
+      url: "https://github.com/dgulli/MyAITeam",
+      summary: "Specialized Claude Code subagents for Google Cloud architecture, Terraform, ADK engineering, SRE and verification.",
+      tags: ["Claude Code", "ADK", "GCP"],
+    },
+    {
+      name: "gemma-local",
+      url: "https://github.com/dgulli/gemma-local",
+      summary: "Local Gemma 4 inference setup on Linux and RDNA4 via Ollama, wired into OpenCode and MCP servers.",
+      tags: ["Gemma 4", "Ollama", "MCP"],
     },
   ],
 

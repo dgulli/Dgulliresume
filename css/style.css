@@ -254,6 +254,26 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 @media (max-width: 1020px) { .work { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 680px) { .work { grid-template-columns: 1fr; } }
 
+/* ---------- Open source row ---------- */
+.oss { margin-top: 56px; padding-top: 44px; border-top: 1px solid var(--border); }
+.oss__head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 24px; margin-bottom: 24px; }
+.oss__head .kicker { margin-bottom: 6px; }
+.oss__head h3 { font-size: clamp(22px, 2.8vw, 28px); font-weight: 700; }
+.oss__profile { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); font: 500 14.5px/1 var(--font-body); color: var(--text); text-decoration: none; transition: border-color .25s, color .25s, transform .25s var(--ease); }
+.oss__profile svg { width: 17px; height: 17px; color: var(--accent); transition: transform .25s var(--ease); }
+.oss__profile:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+.oss__profile:hover svg:last-child { transform: translateX(3px); }
+.oss__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.oss__card { display: flex; flex-direction: column; padding: 22px 24px; text-decoration: none; }
+.oss__card-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.oss__card-top h4 { font-size: 18.5px; font-weight: 600; transition: color .25s; }
+.oss__card-top svg { width: 18px; height: 18px; color: var(--muted); transition: color .25s, transform .25s var(--ease); }
+.oss__card:hover .oss__card-top h4 { color: var(--accent); }
+.oss__card:hover .oss__card-top svg { color: var(--accent); transform: translate(2px, -2px); }
+.oss__summary { margin: 10px 0 18px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.oss__card .chips { margin-top: auto; }
+@media (max-width: 920px) { .oss__grid { grid-template-columns: 1fr; } }
+
 /* ---------- Experience timeline ---------- */
 .timeline { position: relative; padding-left: 40px; }
 .timeline__rail, .timeline__fill { position: absolute; left: 9px; top: 8px; width: 2px; border-radius: 2px; }
