@@ -27,7 +27,7 @@ window.RESUME = {
   /* ---------- Hero ---------- */
   hero: {
     greeting: "Hi, I'm Dave Gulli",
-    headline: ["I take generative AI", "from idea to production", "in regulated industries."],
+    headline: ["I take AI systems", "from idea to production", "in regulated industries."],
     accentLine: 1, // which headline line gets the accent colour (0-based)
     intro:
       "I'm a Forward Deployed Engineer at Google Cloud. I design and build agentic systems, evaluation frameworks and guardrails for banks, telcos and government agencies across Australia and Asia-Pacific, working hands-on with their teams until they're live.",
@@ -44,13 +44,13 @@ window.RESUME = {
 
   /* ---------- Resume summary (used verbatim on the printable resume) ---------- */
   summary:
-    "Forward deployed engineer with more than 20 years in customer-facing technical roles, the last six at Google Cloud. I advise banks, telcos and government agencies across Australia and Asia-Pacific on adopting generative AI, then design and build the agentic systems, evaluation frameworks and guardrails that take them into production under APRA, MAS and ISM requirements. Former CTO and AUNZ pre-sales site lead who works with executives and engineering teams alike and writes production Python. NV1 security cleared.",
+    "Forward deployed engineer with more than 20 years in customer-facing technical roles, the last six at Google Cloud. I work with banks, telcos and government agencies across Australia and Asia-Pacific to take AI into production, designing and building the agentic systems, evaluation frameworks and guardrails required under APRA, MAS and ISM. Former CTO and AUNZ pre-sales site lead who works with executives and engineering teams alike and writes production Python. NV1 security cleared.",
 
   /* ---------- About section (website wording) ---------- */
   about: [
-    "I build generative AI systems for banks, telcos and government agencies, working inside their teams until the thing is in production. I've spent more than 20 years in customer-facing technical roles, the last six at Google Cloud.",
-    "That means writing the code myself: agentic systems, the evaluation frameworks that prove they work, and the guardrails that keep them safe, all built to meet APRA, MAS and ISM requirements.",
-    "I'm also a former CTO and AUNZ pre-sales site lead, which helps when a design has to get past executives, security and model risk before it can ship.",
+    "Most enterprise AI work stalls between a working prototype and production sign-off. I embed with customer engineering teams to close that gap and stay until the system is live.",
+    "That means writing the Python, Terraform and CI gates myself: agentic workflows, evaluation harnesses that prove accuracy and cost, and fail-closed guardrails built for APRA, MAS and ISM requirements.",
+    "Twenty years in customer-facing technical roles — including CTO and AUNZ pre-sales site lead — means I can take the same architecture into CISO, model risk and executive reviews and get it approved.",
   ],
   highlights: [
     { value: 20, suffix: "+", label: "years in customer-facing technical roles" },
@@ -161,16 +161,6 @@ window.RESUME = {
         "Earlier at the same bank: an event-driven system automating project provisioning and security perimeter enrolment.",
       ],
       tags: ["High availability", "Payments", "Google Cloud"],
-    },
-    {
-      name: "Cell-based architecture on Google Cloud",
-      client: "Australian unicorn",
-      summary: "A planned cell-based architecture for the company's Google Cloud deployment.",
-      points: [
-        "Co-developed the architecture and consulted on its design.",
-        "Planned for an estimated 27,000 CPUs serving 27 million users.",
-      ],
-      tags: ["Cell-based architecture", "Scale", "Google Cloud"],
     },
   ],
 
